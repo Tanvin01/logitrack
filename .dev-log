@@ -1,3 +1,4 @@
 [2025-09-11T14:49:00] feat: add responsive mobile navigation
 [2025-10-29T11:04:00] fix: correct date formatting for timezone handling
 [2025-11-05T14:48:00] feat: add dark mode support
+[2025-11-12T16:28:00] fix: improve error messages for API failures
