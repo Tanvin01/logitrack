@@ -10,3 +10,5 @@
 [2026-03-04T16:12:00] fix: improve error messages for API failures
 [2026-03-21T11:57:00] feat: add error boundary with fallback UI
 [2026-04-10T14:56:00] perf: lazy load components for better FCP
+
+[2026-02-07T09:45:00] feat: initialise React + Vite with Redux Toolkit store
