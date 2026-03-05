@@ -32,3 +32,4 @@
 [2026-06-10T13:30:00] feat: implement demand forecasting from historical data
 
 [2026-02-07T09:45:00] feat: initialise React Vite with Redux Toolkit store
+[2026-03-05T09:15:00] feat: build inventory list with RTK Query and pagination
