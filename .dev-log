@@ -18,3 +18,5 @@
 [2026-03-10T14:00:00] feat: add MongoDB product schema with variant support
 
 [2026-04-04T09:00:00] feat: implement stock adjustment with reason and audit trail
+
+[2026-04-09T14:15:00] feat: add low-stock alert cron job with email notifications
