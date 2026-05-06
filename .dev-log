@@ -37,3 +37,4 @@
 [2026-04-04T09:00:00] feat: implement stock adjustment with reason and audit trail
 [2026-04-09T14:15:00] feat: add low-stock alert cron job with email notifications
 [2026-04-14T10:00:00] feat: build shipment tracking with multi-carrier support
+[2026-05-06T10:30:00] feat: add Excel report export with ExcelJS
