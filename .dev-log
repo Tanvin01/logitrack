@@ -24,3 +24,5 @@
 [2026-04-14T10:00:00] feat: build shipment tracking with multi-carrier support
 
 [2026-05-06T10:30:00] feat: add Excel report export with ExcelJS
+
+[2026-05-12T13:00:00] feat: build supplier portal with purchase order workflow
